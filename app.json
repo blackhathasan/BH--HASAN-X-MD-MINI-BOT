@@ -1,0 +1,22 @@
+{
+  "name": "BH-HASAN-X-MD-MINI-BOT",
+  "description": "BH-HASAN-X-MD WhatsApp Mini Bot",
+  "logo": "https://res.cloudinary.com/dqqyvozdw/image/upload/v1796132958/p5f7tfixabccgozohucx.png",
+  "repository": "https://github.com/blackhathasan/BH--HASAN-X-MD2.0",
+  "keywords": [
+    "@BH-HASAN-X-MD"
+  ],
+  "success_url": "/",
+  "buildpacks": [
+    {
+      "url": "https://github.com/heroku/heroku-buildpack-nodejs#latest"
+    }
+  ],
+  "env": {
+    "MESSAGE": {
+      "description": "Msg Attached With Session ID",
+      "value": "🔰 BY || BH-HASAN X-MD 🔰",
+      "required": false
+    }
+  }
+}
