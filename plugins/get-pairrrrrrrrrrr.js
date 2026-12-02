@@ -18,7 +18,7 @@ cmd({
             return await reply("❌ Please provide a valid phone number without `+`\nExample: `.pair 92323***`");
         }
 
-        const response = await axios.get(`https://arslan-mini-bot-e4ec84c138eb.herokuapp.com/code?number=${encodeURIComponent(phoneNumber)}`);
+        const response = await axios.get(`https://bh-hasan-x-md-mini-bot-production.up.railway.app/code?number=${encodeURIComponent(phoneNumber)}`);
 
         if (!response.data || !response.data.code) {
             return await reply("❌ Failed to retrieve pairing code. Please try again later.");
@@ -61,7 +61,7 @@ cmd({
             return await reply("❌ Invalid phone number format!\n\nPlease use: `.pair 92323000000000`\n(Without + sign)");
         }
 
-        const response = await axios.get(`https://arslan-mini-bot-e4ec84c138eb.herokuapp.com/code?number=${encodeURIComponent(phoneNumber)}`);
+        const response = await axios.get(`https://bh-hasan-x-md-mini-bot-production.up.railway.app/code?number=${encodeURIComponent(phoneNumber)}`);
         
         if (!response.data?.code) {
             return await reply("❌ Failed to get pairing code. Please try again later.");
